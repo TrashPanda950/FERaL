@@ -1,0 +1,13 @@
+# KiCad transient files
+*.kicad_prl
+*.lck
+_autosave-*
+*-backups/
+_history/
+_restore_backup*/
+*.bak
+*.tmp
+*~
+ImportGuide.html
+.DS_Store
+Thumbs.db

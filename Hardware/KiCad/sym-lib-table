@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "STM32F405RGT6") (type "KiCad") (uri "${KIPRJMOD}/Libraries/STM32F405RGT6/KiCADv6/2026-11-28_20-12-36.kicad_sym") (options "") (descr ""))
+	(lib (name "BMI088") (type "KiCad") (uri "${KIPRJMOD}/Libraries/BMI088/BMI088.kicad_sym") (options "") (descr ""))
+	(lib (name "ADXL375BCCZ") (type "KiCad") (uri "${KIPRJMOD}/Libraries/ADXL375BCCZ/KiCADv6/2026-11-29_07-11-11.kicad_sym") (options "") (descr ""))
+	(lib (name "BMP390L") (type "KiCad") (uri "${KIPRJMOD}/Libraries/BMP390L/KiCADv6/2026-11-29_07-56-33.kicad_sym") (options "") (descr ""))
+	(lib (name "MMC5983MA") (type "KiCad") (uri "${KIPRJMOD}/Libraries/MMC5983MA/KiCADv6/2026-11-29_08-19-11.kicad_sym") (options "") (descr ""))
+	(lib (name "TPS2121RUXR") (type "KiCad") (uri "${KIPRJMOD}/Libraries/TPS2121RUXR/KiCADv6/2026-12-11_17-47-33.kicad_sym") (options "") (descr ""))
+	(lib (name "SAM-M10Q-00B") (type "KiCad") (uri "${KIPRJMOD}/Libraries/SAM_M10Q_00B/KiCADv6/2026-12-12_19-44-52.kicad_sym") (options "") (descr ""))
+)
