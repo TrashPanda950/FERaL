@@ -3809,7 +3809,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "009f30d6-1349-4ae5-93cc-12295a9fccbc")
 		(property "Reference" "R50"
@@ -3891,7 +3891,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "0f02b4f3-00a2-4365-b0cb-3be2d77653fb")
 		(property "Reference" "Q3"
@@ -4059,7 +4059,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "362eedd6-58e3-4edd-b036-ee6d60477301")
 		(property "Reference" "R40"
@@ -4224,7 +4224,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "452c1549-dfa6-4a4b-a8ff-0ddb198ce9fb")
 		(property "Reference" "J8"
 			(at 121.92 85.09 0)
@@ -4383,7 +4383,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "482f65e2-d3cc-4625-a1ac-b3dafd857a91")
 		(property "Reference" "R37"
@@ -4543,7 +4543,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "57a1d0a4-02c8-4401-a67a-5a0927a003ed")
 		(property "Reference" "R45"
@@ -4917,7 +4917,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "5fac13ff-39c8-476c-90cb-8870222e2c33")
 		(property "Reference" "Q5"
@@ -5081,7 +5081,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6518deee-0e52-4713-ab89-170e4045cc6b")
 		(property "Reference" "R36"
@@ -5241,7 +5241,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6f9f2737-e388-4128-9eab-f14b14d760af")
 		(property "Reference" "R49"
@@ -6293,7 +6293,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d28e0c2e-63b1-404a-ad20-0c7b2e8387f5")
 		(property "Reference" "R41"
@@ -6618,7 +6618,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f2c342f2-9167-4051-a682-1f527814cf97")
 		(property "Reference" "J6"
 			(at 58.42 85.09 0)
@@ -6859,7 +6859,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ff88051a-7dbf-4fc4-a47d-9dffb61bb44e")
 		(property "Reference" "R46"

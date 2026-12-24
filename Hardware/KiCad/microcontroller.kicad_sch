@@ -10133,13 +10133,13 @@
 		(uuid "4bff56a1-b269-4a31-9feb-0a98dd7f9d09")
 	)
 	(junction
-		(at 264.16 44.45)
+		(at 260.35 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f8c20b0-af74-4735-b98f-86e9cac6651b")
 	)
 	(junction
-		(at 241.3 44.45)
+		(at 245.11 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63cfbbf3-0355-476a-b6fd-4c2152178122")
@@ -10374,7 +10374,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 44.45) (xy 264.16 44.45)
+			(xy 256.54 44.45) (xy 260.35 44.45)
 		)
 		(stroke
 			(width 0)
@@ -10414,7 +10414,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 40.64) (xy 241.3 44.45)
+			(xy 245.11 40.64) (xy 245.11 44.45)
 		)
 		(stroke
 			(width 0)
@@ -10474,7 +10474,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 45.72) (xy 241.3 44.45)
+			(xy 245.11 45.72) (xy 245.11 44.45)
 		)
 		(stroke
 			(width 0)
@@ -10564,7 +10564,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 40.64) (xy 264.16 44.45)
+			(xy 260.35 40.64) (xy 260.35 44.45)
 		)
 		(stroke
 			(width 0)
@@ -10594,7 +10594,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 53.34) (xy 252.73 53.34)
+			(xy 245.11 53.34) (xy 252.73 53.34)
 		)
 		(stroke
 			(width 0)
@@ -10614,7 +10614,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 44.45) (xy 248.92 44.45)
+			(xy 245.11 44.45) (xy 248.92 44.45)
 		)
 		(stroke
 			(width 0)
@@ -10814,7 +10814,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 53.34) (xy 264.16 53.34)
+			(xy 252.73 53.34) (xy 260.35 53.34)
 		)
 		(stroke
 			(width 0)
@@ -10844,7 +10844,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 44.45) (xy 264.16 45.72)
+			(xy 260.35 44.45) (xy 260.35 45.72)
 		)
 		(stroke
 			(width 0)
@@ -11598,7 +11598,7 @@
 	)
 	(global_label "OSC_OUT"
 		(shape input)
-		(at 264.16 40.64 0)
+		(at 260.35 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11608,7 +11608,7 @@
 		)
 		(uuid "770c5bea-88c6-49f5-b718-e99216cf458c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.5514 40.64 0)
+			(at 271.7414 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12030,7 +12030,7 @@
 	)
 	(global_label "OSC_IN"
 		(shape input)
-		(at 241.3 40.64 180)
+		(at 245.11 40.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -12040,7 +12040,7 @@
 		)
 		(uuid "de32bf96-ef7f-4a2c-b337-0cc49461e123")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.6019 40.64 0)
+			(at 235.4119 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14758,7 +14758,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 241.3 49.53 0)
+		(at 245.11 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14768,7 +14768,7 @@
 		(dnp no)
 		(uuid "7f9a9cac-cbe2-40ef-afc4-2a82a07b7d7a")
 		(property "Reference" "C12"
-			(at 231.648 48.514 0)
+			(at 235.458 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14779,7 +14779,7 @@
 			)
 		)
 		(property "Value" "12pF"
-			(at 231.648 51.054 0)
+			(at 235.458 51.054 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14790,7 +14790,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 242.2652 53.34 0)
+			(at 246.0752 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14801,7 +14801,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 49.53 0)
+			(at 245.11 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14812,7 +14812,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 241.3 49.53 0)
+			(at 245.11 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15417,7 +15417,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 264.16 49.53 0)
+		(at 260.35 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15428,7 +15428,7 @@
 		(fields_autoplaced yes)
 		(uuid "c256b112-d197-4287-aab6-05aa419cbca3")
 		(property "Reference" "C13"
-			(at 267.97 48.2599 0)
+			(at 264.16 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15439,7 +15439,7 @@
 			)
 		)
 		(property "Value" "12pF"
-			(at 267.97 50.7999 0)
+			(at 264.16 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15450,7 +15450,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 265.1252 53.34 0)
+			(at 261.3152 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15461,7 +15461,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 49.53 0)
+			(at 260.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15472,7 +15472,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 264.16 49.53 0)
+			(at 260.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
