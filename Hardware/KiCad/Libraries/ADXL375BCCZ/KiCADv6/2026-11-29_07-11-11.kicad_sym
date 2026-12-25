@@ -114,7 +114,7 @@
 			)
 		)
 		(symbol "ADXL375BCCZ_0_1"
-			(pin unspecified line
+			(pin power_in line
 				(at 17.78 0 0)
 				(length 5.08)
 				(name "VDD_I/O"
@@ -132,7 +132,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 53.34 -7.62 180)
 				(length 5.08)
 				(name "GND"
@@ -150,7 +150,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 53.34 -20.32 180)
 				(length 5.08)
 				(name "RESERVED"
@@ -168,7 +168,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 53.34 -10.16 180)
 				(length 5.08)
 				(name "GND"
@@ -186,7 +186,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 53.34 -12.7 180)
 				(length 5.08)
 				(name "GND"
@@ -204,7 +204,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin power_in line
 				(at 17.78 -5.08 0)
 				(length 5.08)
 				(name "VS"
@@ -222,7 +222,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 17.78 -25.4 0)
 				(length 5.08)
 				(name "*CS"
@@ -240,7 +240,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 53.34 0 180)
 				(length 5.08)
 				(name "INT1"
@@ -258,7 +258,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 53.34 -2.54 180)
 				(length 5.08)
 				(name "INT2"
@@ -276,7 +276,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin free line
 				(at 53.34 -25.4 180)
 				(length 5.08)
 				(name "NC"
@@ -294,7 +294,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin passive line
 				(at 53.34 -17.78 180)
 				(length 5.08)
 				(name "RESERVED"
@@ -348,7 +348,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 17.78 -10.16 0)
 				(length 5.08)
 				(name "SCL/SCLK"
