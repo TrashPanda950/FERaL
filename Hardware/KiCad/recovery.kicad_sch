@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "44f477a6-8a97-4203-87e3-4473f5f17f0a")
 	(paper "A4")
+	(title_block
+		(title "Flight Event Radio Logger (FERaL)")
+		(rev "0.1")
+		(company "Akhil Kodadhala")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
@@ -323,6 +328,207 @@
 					(at -2.54 -2.54 0)
 					(length 2.54)
 					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1535,6 +1741,19 @@
 		)
 		(uuid "6af55f08-ea31-4785-b2d2-289d7a5672c6")
 	)
+	(text "Firing LED's\n"
+		(exclude_from_sim no)
+		(at 188.722 21.082 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify right)
+		)
+		(uuid "898364d4-9069-4aeb-b287-45b0f0ad4956")
+	)
 	(text "Pyro Drogue 2\n"
 		(exclude_from_sim no)
 		(at 100.584 82.296 0)
@@ -1663,6 +1882,12 @@
 		(uuid "9925cdc6-d79a-4485-a964-9db4851f4591")
 	)
 	(junction
+		(at 201.93 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0d64828-360a-4ccf-9ab8-c3b82cdfef6a")
+	)
+	(junction
 		(at 137.16 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1727,6 +1952,26 @@
 			(type default)
 		)
 		(uuid "1293d5b9-01e0-4a09-aadb-138877971187")
+	)
+	(wire
+		(pts
+			(xy 201.93 48.26) (xy 205.74 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "140cf4ff-6b6f-4706-a1c7-0ecc1013036d")
+	)
+	(wire
+		(pts
+			(xy 201.93 40.64) (xy 201.93 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f057c43-31c3-4cd5-a259-8863b0803f8f")
 	)
 	(wire
 		(pts
@@ -1810,6 +2055,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 43.18) (xy 245.11 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46d8e6b8-e2ef-4c94-87b5-90a601a4cfe3")
+	)
+	(wire
+		(pts
 			(xy 82.55 107.95) (xy 80.01 107.95)
 		)
 		(stroke
@@ -1880,6 +2135,26 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 40.64) (xy 245.11 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c2d5814-7f54-4c0f-9531-0395e5227a33")
+	)
+	(wire
+		(pts
+			(xy 201.93 40.64) (xy 205.74 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6062507b-0440-4adc-a408-943cd1fe909d")
+	)
+	(wire
+		(pts
 			(xy 73.66 66.04) (xy 80.01 66.04)
 		)
 		(stroke
@@ -1907,6 +2182,16 @@
 			(type default)
 		)
 		(uuid "71adc39e-e59f-41a6-b64a-c3b339ec361f")
+	)
+	(wire
+		(pts
+			(xy 223.52 43.18) (xy 223.52 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "756216e2-86db-43c5-9c39-7d7164bcf5f0")
 	)
 	(wire
 		(pts
@@ -1967,6 +2252,16 @@
 			(type default)
 		)
 		(uuid "83ce988d-cc49-4f39-8dfd-98374f27ac80")
+	)
+	(wire
+		(pts
+			(xy 223.52 48.26) (xy 220.98 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87fbc903-469f-4e67-ab1e-000f556da97d")
 	)
 	(wire
 		(pts
@@ -2127,6 +2422,16 @@
 			(type default)
 		)
 		(uuid "a6919c82-6163-4b8d-8f5e-cf5128ae6cba")
+	)
+	(wire
+		(pts
+			(xy 201.93 48.26) (xy 201.93 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a914aee1-1add-4cfa-bc3a-bfeafaeeaa8c")
 	)
 	(wire
 		(pts
@@ -2532,6 +2837,54 @@
 			)
 		)
 	)
+	(global_label "Pyro_1M_LED"
+		(shape input)
+		(at 245.11 43.18 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c1278ce-f7da-482b-8474-9b756034088f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.3112 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "Pyro_1D_LED"
+		(shape input)
+		(at 245.11 40.64 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b355ab86-5933-44fb-8ad5-e44507cb0d6b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 260.1298 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "PYRO_1D_CMD"
 		(shape input)
 		(at 82.55 57.15 0)
@@ -2616,7 +2969,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "009f30d6-1349-4ae5-93cc-12295a9fccbc")
-		(property "Reference" "R50"
+		(property "Reference" "R52"
 			(at 146.05 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2680,7 +3033,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R50")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -2784,7 +3137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c3f41e2-3efe-4f98-bd02-fe8444085c8a")
-		(property "Reference" "R44"
+		(property "Reference" "R46"
 			(at 133.35 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2848,7 +3201,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R44")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -2866,7 +3219,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "362eedd6-58e3-4edd-b036-ee6d60477301")
-		(property "Reference" "R40"
+		(property "Reference" "R43"
 			(at 82.55 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2930,7 +3283,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R40")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -3112,7 +3465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4544c7a5-fc3f-4902-9380-9862e3411b1b")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR083"
 			(at 161.29 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3172,7 +3525,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR080")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -3190,7 +3543,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "482f65e2-d3cc-4625-a1ac-b3dafd857a91")
-		(property "Reference" "R37"
+		(property "Reference" "R40"
 			(at 69.85 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3254,7 +3607,97 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R37")
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 209.55 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49d3c7f5-489d-4024-9c17-76429ae838a4")
+		(property "Reference" "D3"
+			(at 205.74 45.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 209.6135 45.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_01005_0402Metric"
+			(at 209.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 209.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 209.55 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "19771760-8bcb-4a58-9152-b255bd650b82")
+		)
+		(pin "1"
+			(uuid "e042e1ae-1cf3-431b-8684-79d88df57d91")
+		)
+		(instances
+			(project "FERAL_0.1"
+				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -3272,7 +3715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50a6e0a2-bf48-4250-b5cc-01b5de5bc15c")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR078"
 			(at 97.79 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3332,7 +3775,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR071")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -3350,7 +3793,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "57a1d0a4-02c8-4401-a67a-5a0927a003ed")
-		(property "Reference" "R45"
+		(property "Reference" "R47"
 			(at 133.35 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3414,7 +3857,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R45")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -3518,7 +3961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f6c73e7-b8cc-46b5-a160-123938afc0ed")
-		(property "Reference" "R34"
+		(property "Reference" "R37"
 			(at 69.85 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3582,7 +4025,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R34")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -3686,7 +4129,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61b5c5fe-8041-429a-8303-69173cd450b8")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR074"
 			(at 33.02 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -3746,7 +4189,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR070")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -3764,7 +4207,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6518deee-0e52-4713-ab89-170e4045cc6b")
-		(property "Reference" "R36"
+		(property "Reference" "R39"
 			(at 69.85 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3828,7 +4271,84 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R36")
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 201.93 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "688063b0-1492-4f38-b1c4-b153b8ee03fd")
+		(property "Reference" "#PWR084"
+			(at 201.93 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.93 60.198 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 201.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "611eb71c-c612-4c2b-ac61-464324bbb30a")
+		)
+		(instances
+			(project "FERAL_0.1"
+				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -3846,7 +4366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "691b3712-aea6-4701-b484-a5b4cc2c3fea")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR082"
 			(at 161.29 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3906,7 +4426,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR079")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -3924,7 +4444,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6f9f2737-e388-4128-9eab-f14b14d760af")
-		(property "Reference" "R49"
+		(property "Reference" "R51"
 			(at 146.05 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3988,7 +4508,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R49")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -4006,7 +4526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78e7e758-d470-4b74-a43e-59e36e393110")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR080"
 			(at 137.16 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4066,7 +4586,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR077")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -4084,7 +4604,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81e5b478-eff8-444e-9cb6-6c35d73c958a")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR079"
 			(at 97.79 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4144,7 +4664,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR072")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -4162,7 +4682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83055656-1501-43bd-a1b0-f4bf3461ac52")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR081"
 			(at 137.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4222,7 +4742,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR078")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -4240,7 +4760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ebdda76-8d92-432f-a5c6-d7aea2dd2a1d")
-		(property "Reference" "R35"
+		(property "Reference" "R38"
 			(at 69.85 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4304,7 +4824,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R35")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -4322,7 +4842,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "903c4199-7827-4d66-ad46-f0a65f059433")
-		(property "Reference" "R38"
+		(property "Reference" "R41"
 			(at 82.55 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,7 +4906,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R38")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -4486,7 +5006,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96f47106-7c3e-4a6d-878c-55b6d9766ab8")
-		(property "Reference" "R48"
+		(property "Reference" "R50"
 			(at 146.05 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4550,7 +5070,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R48")
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -4568,7 +5088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a199106c-d715-4a32-a8b2-6328bd18d94d")
-		(property "Reference" "R43"
+		(property "Reference" "R45"
 			(at 133.35 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4632,7 +5152,86 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R43")
+					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 217.17 48.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5e3926e-92dc-45e0-98bc-c486344ff53f")
+		(property "Reference" "R54"
+			(at 215.9 45.466 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 219.71 45.466 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 46.482 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 217.17 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cef4da36-ffe9-43a7-9936-e141ef818bee")
+		)
+		(pin "2"
+			(uuid "e5b16f32-72e1-4b20-91a3-d4d25b312131")
+		)
+		(instances
+			(project "FERAL_0.1"
+				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -4650,7 +5249,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b2267e48-2f85-4839-989c-f95a1b3e511f")
-		(property "Reference" "R39"
+		(property "Reference" "R42"
 			(at 82.55 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4714,7 +5313,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R39")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -4732,7 +5331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b92a8d7b-1dee-4ceb-ba56-a2c9182af291")
-		(property "Reference" "R47"
+		(property "Reference" "R49"
 			(at 146.05 50.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4796,7 +5395,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R47")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -4814,7 +5413,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc92249a-0bea-4fad-a1e4-596ea18e665c")
-		(property "Reference" "R42"
+		(property "Reference" "R36"
 			(at 46.99 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4876,7 +5475,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R42")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -4976,7 +5575,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d28e0c2e-63b1-404a-ad20-0c7b2e8387f5")
-		(property "Reference" "R41"
+		(property "Reference" "R44"
 			(at 82.55 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5040,7 +5639,176 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R41")
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 217.17 40.64 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3b816b8-26b6-4fd0-915b-f46a25af8cdc")
+		(property "Reference" "R53"
+			(at 215.9 37.846 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 219.71 37.846 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.17 38.862 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 217.17 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7704f073-a721-4ade-8781-6ee2912c4103")
+		)
+		(pin "2"
+			(uuid "fb207f81-6c7f-4e82-8628-35000b9507da")
+		)
+		(instances
+			(project "FERAL_0.1"
+				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 209.55 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e85f17f6-80cb-4a8b-804b-5a7a4a413bc8")
+		(property "Reference" "D2"
+			(at 205.74 37.846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 209.6135 37.846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_01005_0402Metric"
+			(at 209.55 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 209.55 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 209.55 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9bb8dd86-184b-461c-8996-fb6d33236f03")
+		)
+		(pin "1"
+			(uuid "ca3bc1e4-f405-4ee1-be8e-666980a3766a")
+		)
+		(instances
+			(project "FERAL_0.1"
+				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5144,7 +5912,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9d46d31-a675-4fc0-9253-0210d332b794")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR077"
 			(at 73.66 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5204,7 +5972,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR069")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -5222,7 +5990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea61c3d2-b019-4219-801f-512e8734df3f")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR076"
 			(at 73.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5282,7 +6050,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR068")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -5382,7 +6150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9b8ce96-951d-4f1b-bbf1-5593b110d6c4")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR075"
 			(at 38.1 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5442,7 +6210,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "#PWR067")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -5542,7 +6310,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ff88051a-7dbf-4fc4-a47d-9dffb61bb44e")
-		(property "Reference" "R46"
+		(property "Reference" "R48"
 			(at 133.35 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5606,7 +6374,7 @@
 		(instances
 			(project "FERAL_0.1"
 				(path "/4ec046a5-6c65-4e65-a029-3cfc47493128/571dcb8d-92dd-4409-b007-b2d23b9985da"
-					(reference "R46")
+					(reference "R48")
 					(unit 1)
 				)
 			)

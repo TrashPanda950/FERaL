@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "4ec046a5-6c65-4e65-a029-3cfc47493128")
 	(paper "A4")
+	(title_block
+		(title "Flight Event Radio Logger (FERaL)")
+		(rev "0.1")
+		(company "Akhil Kodadhala")
+	)
 	(lib_symbols)
 	(polyline
 		(pts
@@ -89,7 +94,8 @@
 			(type solid)
 		)
 		(fill
-			(type outline)
+			(type color)
+			(color 0 0 0 0)
 		)
 		(uuid "10747425-5a57-45a3-9ade-b7ff653581af")
 	)
@@ -150,7 +156,8 @@
 			(type solid)
 		)
 		(fill
-			(type outline)
+			(type color)
+			(color 0 0 0 0)
 		)
 		(uuid "27dd2117-cf97-461f-b169-40debf789e23")
 	)
@@ -216,7 +223,8 @@
 			(type solid)
 		)
 		(fill
-			(type outline)
+			(type color)
+			(color 0 0 0 0)
 		)
 		(uuid "5ec16060-6565-45ca-9b91-ff380443135e")
 	)
@@ -275,7 +283,8 @@
 			(type solid)
 		)
 		(fill
-			(type outline)
+			(type color)
+			(color 0 0 0 0)
 		)
 		(uuid "6b39ea84-ec28-4cd9-9d2a-005cb42d29d7")
 	)
@@ -368,21 +377,10 @@
 			(type solid)
 		)
 		(fill
-			(type outline)
+			(type color)
+			(color 0 0 0 0)
 		)
 		(uuid "95277f3f-234a-4a49-802f-a098de35b8c6")
-	)
-	(rectangle
-		(start 19.05 19.05)
-		(end 168.91 133.985)
-		(stroke
-			(width 0.254)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a8a1d73a-fda0-4c40-8a2c-fbfc610f911b")
 	)
 	(text "Flight Event Radio Logger (FERaL)"
 		(exclude_from_sim no)

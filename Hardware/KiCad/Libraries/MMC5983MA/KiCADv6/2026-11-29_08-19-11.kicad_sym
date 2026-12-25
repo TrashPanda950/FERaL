@@ -113,7 +113,7 @@
 		)
 		(symbol "MMC5983MA_0_1"
 			(pin input line
-				(at 17.78 -2.54 0)
+				(at 17.78 0 0)
 				(length 5.08)
 				(name "SCL/SPI_SCK"
 					(effects
@@ -131,7 +131,7 @@
 				)
 			)
 			(pin power_in line
-				(at 17.78 -5.08 0)
+				(at 17.78 -2.54 0)
 				(length 5.08)
 				(name "VDD"
 					(effects
@@ -184,8 +184,8 @@
 					)
 				)
 			)
-			(pin output line
-				(at 17.78 -12.7 0)
+			(pin tri_state line
+				(at 17.78 -15.24 0)
 				(length 5.08)
 				(name "SPI_SDO"
 					(effects
@@ -203,7 +203,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 17.78 -15.24 0)
+				(at 17.78 -17.78 0)
 				(length 5.08)
 				(name "NC"
 					(effects
@@ -221,7 +221,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 17.78 -17.78 0)
+				(at 17.78 -22.86 0)
 				(length 5.08)
 				(name "NC"
 					(effects
@@ -239,7 +239,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 17.78 -20.32 0)
+				(at 17.78 -25.4 0)
 				(length 5.08)
 				(name "NC"
 					(effects
@@ -257,7 +257,7 @@
 				)
 			)
 			(pin input line
-				(at 53.34 -20.32 180)
+				(at 53.34 -25.4 180)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -275,7 +275,7 @@
 				)
 			)
 			(pin passive line
-				(at 53.34 -17.78 180)
+				(at 53.34 -22.86 180)
 				(length 5.08)
 				(name "CAP"
 					(effects
@@ -293,7 +293,7 @@
 				)
 			)
 			(pin input line
-				(at 53.34 -15.24 180)
+				(at 53.34 -17.78 180)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -311,7 +311,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 53.34 -12.7 180)
+				(at 53.34 -15.24 180)
 				(length 5.08)
 				(name "NC"
 					(effects
@@ -365,7 +365,7 @@
 				)
 			)
 			(pin output line
-				(at 53.34 -5.08 180)
+				(at 53.34 -2.54 180)
 				(length 5.08)
 				(name "INT"
 					(effects
@@ -383,7 +383,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 53.34 -2.54 180)
+				(at 53.34 0 180)
 				(length 5.08)
 				(name "SDA/SPI_SDI"
 					(effects

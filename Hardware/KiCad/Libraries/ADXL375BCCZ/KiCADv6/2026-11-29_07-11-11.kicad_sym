@@ -312,7 +312,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 17.78 -20.32 0)
 				(length 5.08)
 				(name "SDO/ALT_ADDRESS"
@@ -330,7 +330,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin bidirectional line
 				(at 17.78 -15.24 0)
 				(length 5.08)
 				(name "SDA/SDI/SDIO"

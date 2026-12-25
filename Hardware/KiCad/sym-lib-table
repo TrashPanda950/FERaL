@@ -7,4 +7,6 @@
 	(lib (name "MMC5983MA") (type "KiCad") (uri "${KIPRJMOD}/Libraries/MMC5983MA/KiCADv6/2026-11-29_08-19-11.kicad_sym") (options "") (descr ""))
 	(lib (name "TPS2121RUXR") (type "KiCad") (uri "${KIPRJMOD}/Libraries/TPS2121RUXR/KiCADv6/2026-12-11_17-47-33.kicad_sym") (options "") (descr ""))
 	(lib (name "SAM-M10Q-00B") (type "KiCad") (uri "${KIPRJMOD}/Libraries/SAM_M10Q_00B/KiCADv6/2026-12-12_19-44-52.kicad_sym") (options "") (descr ""))
+	(lib (name "W25Q512JVEIM") (type "KiCad") (uri "${KIPRJMOD}/Libraries/W25Q512JVEIM/W25Q512JVEIM.kicad_sym") (options "") (descr ""))
+	(lib (name "E22-400M22S") (type "KiCad") (uri "${KIPRJMOD}/Libraries/E22-400M22S/KiCADv6/2026-11-30_06-28-52.kicad_sym") (options "") (descr ""))
 )
