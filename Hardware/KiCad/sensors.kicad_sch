@@ -5454,7 +5454,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 251.7648 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5691,7 +5691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 112.7252 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5850,7 +5850,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 170.4848 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -6252,7 +6252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 52.578 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -6334,7 +6334,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 125.4252 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -6569,7 +6569,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BMP390L:10LGA_2X2X0p75_BOS-L"
+		(property "Footprint" "BMP390L:10LGA_2X2X0p75_BOS"
 			(at 54.102 156.718 0)
 			(hide yes)
 			(show_name no)
@@ -6833,7 +6833,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 120.3452 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -6914,7 +6914,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 66.802 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -6995,7 +6995,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 155.2448 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7155,7 +7155,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 28.9052 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -7315,7 +7315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 229.5652 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7395,7 +7395,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "ADXL375BCCZ:LGA_CC-14-1_ADI"
 			(at 62.992 86.106 0)
 			(hide yes)
 			(show_name no)
@@ -7514,7 +7514,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 43.688 36.83 90)
 			(hide yes)
 			(show_name no)
@@ -7594,7 +7594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MMC5983MA_MEM"
+		(property "Footprint" "MMC5983MA:MMC5983MA_MEM"
 			(at 167.64 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7719,7 +7719,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 54.102 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -8033,7 +8033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 177.292 41.91 90)
 			(hide yes)
 			(show_name no)
@@ -8193,7 +8193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 35.2552 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8352,7 +8352,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 154.6352 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8434,7 +8434,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 41.6052 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8593,7 +8593,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 74.422 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -9140,7 +9140,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 101.092 165.1 90)
 			(hide yes)
 			(show_name no)

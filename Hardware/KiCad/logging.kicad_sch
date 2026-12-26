@@ -10,10 +10,7 @@
 		(company "Akhil Kodadhala")
 	)
 	(lib_symbols
-		(symbol "Device:Antenna"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "Connector:Conn_Coaxial"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -23,26 +20,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "AE"
-				(at -1.905 1.905 0)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
-			(property "Value" "Antenna"
-				(at -1.905 0 0)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
 			(property "Footprint" ""
@@ -67,7 +62,7 @@
 					)
 				)
 			)
-			(property "Description" "Antenna"
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -78,7 +73,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "antenna"
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -89,11 +84,34 @@
 					)
 				)
 			)
-			(symbol "Antenna_0_1"
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0 -3.81)
+						(xy -2.54 0) (xy -0.508 0)
 					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -102,12 +120,35 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 0 -2.54) (xy -1.27 2.54)
-					)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
 					(stroke
 						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -115,11 +156,11 @@
 					)
 				)
 			)
-			(symbol "Antenna_1_1"
-				(pin input line
-					(at 0 -5.08 90)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "A"
+					(name "In"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -127,6 +168,24 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2122,6 +2181,16 @@
 		)
 		(uuid "a3e03e03-44f7-42b1-b579-46fb0eca1679")
 	)
+	(text "ANT to U.FL: 50 Ω controlled-impedance routing"
+		(exclude_from_sim no)
+		(at 51.562 71.374 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "def7de87-0b14-484b-96b1-708eea9326b3")
+	)
 	(text "Data Logging"
 		(exclude_from_sim no)
 		(at 177.165 161.925 0)
@@ -2278,7 +2347,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 63.5) (xy 52.07 58.42)
+			(xy 55.88 63.5) (xy 55.88 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2308,7 +2377,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 63.5) (xy 52.07 63.5)
+			(xy 45.72 63.5) (xy 55.88 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2338,7 +2407,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 58.42) (xy 52.07 58.42)
+			(xy 71.12 58.42) (xy 55.88 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2428,6 +2497,26 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 60.96) (xy 39.37 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a728726e-fd6b-4e33-ab9e-2bfaa8b79ca1")
+	)
+	(wire
+		(pts
+			(xy 39.37 63.5) (xy 45.72 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a93aacea-3dbf-4ade-b1c5-21564046f7fc")
+	)
+	(wire
+		(pts
 			(xy 106.68 48.26) (xy 109.22 48.26)
 		)
 		(stroke
@@ -2505,6 +2594,16 @@
 			(type default)
 		)
 		(uuid "e2c65610-1a0a-45b6-8c89-e3406b3fd955")
+	)
+	(wire
+		(pts
+			(xy 44.45 55.88) (xy 45.72 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8e8d9e1-574f-4894-aa09-80b11ec8aaac")
 	)
 	(wire
 		(pts
@@ -3218,7 +3317,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 44.45 109.982 90)
 			(hide yes)
 			(show_name no)
@@ -3278,7 +3377,7 @@
 		(dnp no)
 		(uuid "2e73cc55-53c0-4d3b-9d07-223377daa1ae")
 		(property "Reference" "L2"
-			(at 36.83 58.166 0)
+			(at 47.244 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3289,7 +3388,7 @@
 			)
 		)
 		(property "Value" "330nH"
-			(at 36.83 60.706 0)
+			(at 47.498 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3299,7 +3398,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Coilcraft_0805HQ_2012Metric"
 			(at 45.72 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3310,7 +3409,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.coilcraft.com/getmedia/dd5f20e4-1ff7-43df-8317-b693eb2dce3e/0805cs.pdf"
 			(at 45.72 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3322,6 +3421,17 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 45.72 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805CS-331XJRC"
 			(at 45.72 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3537,7 +3647,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 116.5352 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3618,7 +3728,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 67.0052 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3910,7 +4020,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 64.262 33.02 90)
 			(hide yes)
 			(show_name no)
@@ -4066,7 +4176,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 50.292 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -4304,7 +4414,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 27.6352 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4353,8 +4463,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Antenna")
-		(at 45.72 50.8 0)
+		(lib_id "Connector:Conn_Coaxial")
+		(at 39.37 55.88 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4364,7 +4475,7 @@
 		(dnp no)
 		(uuid "c460309e-01d6-4716-b1cc-6ffea49566fa")
 		(property "Reference" "AE1"
-			(at 36.83 50.038 0)
+			(at 41.148 51.308 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4374,19 +4485,19 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Antenna"
-			(at 36.83 52.578 0)
+		(property "Value" "Conn_Coaxial"
+			(at 36.449 55.88 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 45.72 50.8 0)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 39.37 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4397,7 +4508,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 50.8 0)
+			(at 39.37 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4407,8 +4518,19 @@
 				)
 			)
 		)
-		(property "Description" "Antenna"
-			(at 45.72 50.8 0)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 39.37 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "U.FL-R-SMT-1(10)"
+			(at 39.37 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4420,6 +4542,9 @@
 		)
 		(pin "1"
 			(uuid "53ed137e-828f-4243-835e-b796844a98a8")
+		)
+		(pin "2"
+			(uuid "085548f5-6ab8-4477-af2d-2b1ad23d3606")
 		)
 		(instances
 			(project "FERAL_0.1"
@@ -4615,7 +4740,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 105.41 107.442 90)
 			(hide yes)
 			(show_name no)
@@ -4694,7 +4819,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 117.602 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -4931,7 +5056,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 40.3352 45.72 0)
 			(hide yes)
 			(show_name no)
