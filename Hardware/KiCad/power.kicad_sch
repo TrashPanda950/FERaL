@@ -6251,7 +6251,7 @@
 		)
 		(uuid "0dbf48f7-0b39-45f3-9497-3f90b395defd")
 	)
-	(label "D-_In"
+	(label "BUS_D-"
 		(at 185.42 46.99 0)
 		(effects
 			(font
@@ -6261,7 +6261,7 @@
 		)
 		(uuid "2cbd4f3c-fd6c-4426-ae9c-416176223277")
 	)
-	(label "D+_In"
+	(label "BUS_D+"
 		(at 185.42 52.07 0)
 		(effects
 			(font
@@ -6405,7 +6405,7 @@
 			)
 		)
 	)
-	(global_label "D-_Out"
+	(global_label "D-"
 		(shape input)
 		(at 219.71 48.26 0)
 		(fields_autoplaced yes)
@@ -6417,7 +6417,7 @@
 		)
 		(uuid "0df598b3-1785-4cda-b0fe-91702b933727")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.7104 48.26 0)
+			(at 225.5376 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6429,7 +6429,7 @@
 			)
 		)
 	)
-	(global_label "D+_Out"
+	(global_label "D+"
 		(shape input)
 		(at 219.71 50.8 0)
 		(fields_autoplaced yes)
@@ -6441,7 +6441,7 @@
 		)
 		(uuid "3a135688-b5f6-4718-9792-a33c198cff4c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.7104 50.8 0)
+			(at 225.5376 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
